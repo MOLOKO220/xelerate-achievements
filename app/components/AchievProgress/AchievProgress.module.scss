@@ -1,0 +1,87 @@
+.AchievProgress {
+  border: 0.5px solid rgba(101, 101, 101, 0.5);
+  border-radius: 8px;
+  padding: 16px;
+  width: 100vw;
+  max-width: 618px;
+  height: 109px;
+  backdrop-filter: blur(30px);
+  background: radial-gradient(
+      circle at 100% 50%,
+      rgba(202, 160, 106, 0.18) 0%,
+      rgba(202, 160, 106, 0.1) 15%,
+      rgba(202, 160, 106, 0.04) 30%,
+      rgba(0, 0, 0, 0) 50%
+    ),
+    #252627;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  @media (max-width: 1334px) {
+    margin-bottom: 8px;
+    max-width: none;
+    width: 100%;
+  }
+  @media (max-width: 695px) {
+    width: auto;
+  }
+  > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    > div {
+      display: flex;
+      align-items: center;
+      > img {
+        height: 24px;
+        width: 24px;
+        margin-right: 4px;
+        @media (max-width: 380px) {
+          height: 18 px;
+          width: 18px;
+        }
+      }
+      > h2 {
+        font-family: var(--font-raleway), sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        text-transform: uppercase;
+        color: #a7a7a7;
+        @media (max-width: 380px) {
+          font-size: 10px;
+        }
+      }
+    }
+    > p {
+      font-family: var(--font-raleway), sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #a7a7a7;
+      > span {
+        color: #fff;
+      }
+    }
+  }
+  > main {
+    border: 0.5px solid rgba(101, 101, 101, 0.5);
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    background: rgba(51, 51, 51, 0.6);
+    padding: 3px;
+    display: flex;
+    > div {
+      height: 100%;
+      border-radius: 4px;
+    }
+    .fill {
+      background: linear-gradient(90deg, #6a513a 0%, #c69257 35%, #e0c297 100%);
+      margin-right: 4px;
+    }
+    .rest {
+      flex: 1 1 auto;
+      background: #535353;
+    }
+  }
+}

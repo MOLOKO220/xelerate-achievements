@@ -1,0 +1,28 @@
+{
+  "HeaderAchiv": {
+    "title": "Досягнення",
+    "subtitle": "Ви крутіші, ніж 87% спеціалістів!"
+  },
+  "AchievProgress": {
+    "title": "відкриті досягнення"
+  },
+  "AchievStats": {
+    "rang1": "Досягнень відкрито 1 рангу",
+    "rang2": "Досягнень відкрито 2 рангу",
+    "rang3": "Досягнень відкрито 3 рангу",
+    "closedAchive": "Досягнення закрито"
+  },
+  "AchievFilterBar": {
+    "all_achievements": "Всі досягнення",
+    "platform_achievements": "Досягнення на платформі",
+    "specialist_achievements": "Досягнення спеціаліста",
+    "All_rang": "Всі ранги",
+    "1_rang": "Ранг 1",
+    "2_rang": "Ранг 2",
+    "3_rang": "Ранг 3"
+  },
+  "AchievementsRail": {
+    "platform_title": "Досягнення на платформі",
+    "specialist_title": "Досягнення фахівця"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "HeaderAchiv": {
+    "title": "Achievements",
+    "subtitle": "You are cooler than 87% of specialists!"
+  },
+  "AchievProgress": {
+    "title": "open achievements"
+  },
+  "AchievStats": {
+    "rang1": "Achievements of rank 1 opened",
+    "rang2": "Achievements of rank 2 opened",
+    "rang3": "Achievements of rank 3 opened",
+    "closedAchive": "Achievement closed"
+  },
+  "AchievFilterBar": {
+    "all_achievements": "All achievements",
+    "platform_achievements": "Platform achievements",
+    "specialist_achievements": "Specialist achievements",
+    "All_rang": "All ranks",
+    "1_rang": "Rank 1",
+    "2_rang": "Rank 2",
+    "3_rang": "Rank 3"
+  },
+  "AchievementsRail": {
+    "platform_title": "Achievements on the platform",
+    "specialist_title": "Achievements of the specialist"
+  }
+}

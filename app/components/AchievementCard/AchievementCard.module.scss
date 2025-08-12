@@ -1,0 +1,112 @@
+.AchievementCard {
+  border: 0.5px solid rgba(101, 101, 101, 0.5);
+  border-radius: 16px;
+  padding: 16px;
+  width: 196px;
+  height: 245px;
+  background: linear-gradient(
+    180deg,
+    rgba(40, 40, 40, 0.6) 0%,
+    rgba(12, 11, 11, 0.6) 100%
+  );
+
+  > main {
+    height: 142px;
+    border-bottom: 0.5px solid rgba(255, 255, 255, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+    > .warning {
+      position: absolute;
+      right: 0;
+      top: 0;
+      cursor: pointer;
+      width: 24px;
+      height: 24px;
+    }
+    > svg {
+      height: 115px;
+      width: 115px;
+    }
+  }
+
+  > footer {
+    margin-top: 16px;
+    height: 55px;
+
+    > h5 {
+      font-family: var(--font-raleway), sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 120%;
+      color: #af8d6c;
+      margin-bottom: 4px;
+    }
+    > p {
+      font-family: var(--font-raleway), sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 120%;
+      color: #a7a7a7;
+    }
+  }
+}
+
+.locked {
+  backdrop-filter: blur(30px);
+  background: linear-gradient(
+    180deg,
+    rgba(40, 40, 40, 0.6) 0%,
+    rgba(12, 11, 11, 0.6) 100%
+  );
+}
+
+.in_progress {
+  backdrop-filter: blur(30px);
+  background: linear-gradient(
+    180deg,
+    rgba(94, 94, 94, 0.6) 0%,
+    rgba(58, 58, 58, 0.6) 100%
+  );
+}
+
+.completed {
+  backdrop-filter: blur(30px);
+  background: linear-gradient(
+    180deg,
+    rgba(105, 83, 63, 0.6) 0%,
+    rgba(180, 149, 122, 0.6) 100%
+  );
+}
+
+.progressWrap {
+  font-family: var(--font-raleway), sans-serif;
+  margin-top: 8px;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #a7a7a7;
+}
+
+.progressBar {
+  margin-top: 8px;
+  height: 4px;
+  background: #555;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  backdrop-filter: blur(1px);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.15),
+    inset 0 2px 1px 0 rgba(255, 255, 255, 0.25),
+    inset 0 -2px 1px 0 rgba(0, 0, 0, 0.15);
+  background: linear-gradient(270deg, #d5ba94 0%, #b98756 50%, #534434 100%);
+  border-radius: 2px;
+}

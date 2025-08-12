@@ -1,0 +1,28 @@
+{
+  "HeaderAchiv": {
+    "title": "Достижения",
+    "subtitle": "Вы круче, чем 87% специалистов!"
+  },
+  "AchievProgress": {
+    "title": "открытые достижения"
+  },
+  "AchievStats": {
+    "rang1": "Достижений открыто 1 ранга",
+    "rang2": "Достижений открыто 2 ранга",
+    "rang3": "Достижений открыто 3 ранга",
+    "closedAchive": "Достижение закрыто"
+  },
+  "AchievFilterBar": {
+    "all_achievements": "Все достижения",
+    "platform_achievements": "Достижения на платформе",
+    "specialist_achievements": "Достижения специалиста",
+    "All_rang": "Все ранги",
+    "1_rang": "Ранг 1",
+    "2_rang": "Ранг 2",
+    "3_rang": "Ранг 3"
+  },
+  "AchievementsRail": {
+    "platform_title": "Достижения на платформе",
+    "specialist_title": "Достижения специалиста"
+  }
+}

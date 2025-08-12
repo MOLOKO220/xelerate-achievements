@@ -1,0 +1,19 @@
+.LanguageSwitcher {
+  display: flex;
+  justify-content: space-between;
+  width: 100px;
+  > a {
+    transition: 300ms;
+    filter: grayscale(70%);
+    &:hover {
+      transform: scale(1.4);
+      filter: grayscale(20%);
+    }
+    &:active {
+      transform: scale(1);
+    }
+    > img {
+      border-radius: 3px;
+    }
+  }
+}
